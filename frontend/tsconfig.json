@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "jsx": "react-jsx",       // for React 17+ new JSX transform
+    "lib": ["DOM", "DOM.Iterable", "ESNext"],  // 👈 important
+    "target": "ES2017",
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "strict": true
+  }
+}
